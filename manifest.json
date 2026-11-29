@@ -247,7 +247,7 @@
   {
     "name": "Activity Launcher",
     "description": "Create shortcuts for apps and activities",
-    "apk": "https://f-droid.org/repo/de.szalkowski.activitylauncher_20403.apk"
+    "apk": "https://f-droid.org/repo/de.szalkowski.activitylauncher_20406.apk"
   },
   {
     "name": "Activity Manager",
@@ -462,7 +462,7 @@
   {
     "name": "Agendula: Tasks",
     "description": "A Material 3 Expressive task app with CalDAV sync.",
-    "apk": "https://f-droid.org/repo/de.jeanlucmakiola.agendula_1020099.apk"
+    "apk": "https://f-droid.org/repo/de.jeanlucmakiola.agendula_1030099.apk"
   },
   {
     "name": "Agent",
@@ -502,7 +502,7 @@
   {
     "name": "AIPOS Password Manager",
     "description": "Premium, fully offline, and secure Android password and 2FA TOTP manager.",
-    "apk": "https://f-droid.org/repo/com.aipos.aipospm_6.apk"
+    "apk": "https://f-droid.org/repo/com.aipos.aipospm_11.apk"
   },
   {
     "name": "AirGuard - AirTag protection",
@@ -1067,7 +1067,7 @@
   {
     "name": "APODroid",
     "description": "Sets NASA's pictures of the day as your wallpaper, on its own",
-    "apk": "https://f-droid.org/repo/io.github.buerlino.apodroid_12.apk"
+    "apk": "https://f-droid.org/repo/io.github.buerlino.apodroid_13.apk"
   },
   {
     "name": "Apollo",
@@ -1227,7 +1227,7 @@
   {
     "name": "Ares - formerly Hermes Android",
     "description": "Chat with your Hermes AI agent from your phone",
-    "apk": "https://f-droid.org/repo/com.hermesagent.hermes_android_30611.apk"
+    "apk": "https://f-droid.org/repo/com.hermesagent.hermes_android_30651.apk"
   },
   {
     "name": "Argus",
@@ -1257,7 +1257,7 @@
   {
     "name": "ARK-Launcher",
     "description": "A modern, customizable home-screen launcher built with Jetpack Compose",
-    "apk": "https://f-droid.org/repo/org.arkikeskus.launcher_73.apk"
+    "apk": "https://f-droid.org/repo/org.arkikeskus.launcher_75.apk"
   },
   {
     "name": "Armenian for AnySoftKeyboard",
@@ -1272,12 +1272,12 @@
   {
     "name": "Arrow Escape: Infinite Puzzle",
     "description": "Minimalist arrow puzzle game with infinite levels, zero ads, and total privacy",
-    "apk": "https://f-droid.org/repo/com.sidhant.arrowescape_121.apk"
+    "apk": "https://f-droid.org/repo/com.sidhant.arrowescape_131.apk"
   },
   {
     "name": "ArrowLoop",
     "description": "Two-way sync between your phone and your own storage. No account, no ads.",
-    "apk": "https://f-droid.org/repo/arrowloop.halleluja.design_20704.apk"
+    "apk": "https://f-droid.org/repo/arrowloop.halleluja.design_20800.apk"
   },
   {
     "name": "Arso Vreme",
@@ -1342,7 +1342,7 @@
   {
     "name": "Aster Mail: Encrypted Email",
     "description": "Private email app with end-to-end encryption, aliases, and custom domains",
-    "apk": "https://f-droid.org/repo/org.astermail.android_233.apk"
+    "apk": "https://f-droid.org/repo/org.astermail.android_234.apk"
   },
   {
     "name": "Asteroid's Revenge",
@@ -1412,12 +1412,12 @@
   {
     "name": "Atrium",
     "description": "Control your self-hosted media stack from one app",
-    "apk": "https://f-droid.org/repo/app.atrium_281.apk"
+    "apk": "https://f-droid.org/repo/app.atrium_291.apk"
   },
   {
     "name": "Aucards",
     "description": "Create reusable cards for quick access when non-verbal communication is needed.",
-    "apk": "https://f-droid.org/repo/vadimerenkov.aucards_21.apk"
+    "apk": "https://f-droid.org/repo/vadimerenkov.aucards_23.apk"
   },
   {
     "name": "audav",
@@ -1462,7 +1462,7 @@
   {
     "name": "Audio Visualizer",
     "description": "Audio visualizer for local media playback.",
-    "apk": "https://f-droid.org/repo/io.github.rinoprogram.audiovisualizer_14.apk"
+    "apk": "https://f-droid.org/repo/io.github.rinoprogram.audiovisualizer_15.apk"
   },
   {
     "name": "AudioAnchor",
@@ -1617,7 +1617,7 @@
   {
     "name": "Aves Libre",
     "description": "Gallery and metadata explorer",
-    "apk": "https://f-droid.org/repo/deckers.thibault.aves.libre_18201.apk"
+    "apk": "https://f-droid.org/repo/deckers.thibault.aves.libre_18301.apk"
   },
   {
     "name": "AVIF Viewer",
@@ -1752,7 +1752,7 @@
   {
     "name": "Bag: Bitcoin Portfolio Monitor",
     "description": "Watch-only Bitcoin tracker: xpub, Bitkey multisig, widget. Private, no ads.",
-    "apk": "https://f-droid.org/repo/app.bitbag_331.apk"
+    "apk": "https://f-droid.org/repo/app.bitbag_341.apk"
   },
   {
     "name": "Bagatur Chess Engine",
@@ -1842,12 +1842,12 @@
   {
     "name": "baresip",
     "description": "VoIP and mobile calling and messaging app based on baresip library",
-    "apk": "https://f-droid.org/repo/com.tutpro.baresip_586.apk"
+    "apk": "https://f-droid.org/repo/com.tutpro.baresip_588.apk"
   },
   {
     "name": "baresip+",
     "description": "VoIP and mobile calling and messaging app based on baresip library",
-    "apk": "https://f-droid.org/repo/com.tutpro.baresip.plus_341.apk"
+    "apk": "https://f-droid.org/repo/com.tutpro.baresip.plus_343.apk"
   },
   {
     "name": "BARIA",
@@ -1872,7 +1872,7 @@
   {
     "name": "BasicSync",
     "description": "A simple app for running Syncthing on Android",
-    "apk": "https://f-droid.org/repo/com.chiller3.basicsync_203521.apk"
+    "apk": "https://f-droid.org/repo/com.chiller3.basicsync_203777.apk"
   },
   {
     "name": "Basque for AnySoftKeyboard",
@@ -1892,7 +1892,7 @@
   {
     "name": "Battery Monitor",
     "description": "Monitor your device's battery status in detail in real time",
-    "apk": "https://f-droid.org/repo/codes.swistak.batterymonitor_1007002.apk"
+    "apk": "https://f-droid.org/repo/codes.swistak.batterymonitor_1007003.apk"
   },
   {
     "name": "Battery Notification",
@@ -1972,7 +1972,7 @@
   {
     "name": "Beanbook",
     "description": "Plain-text accounting for Beancount, on your phone, with no account.",
-    "apk": "https://f-droid.org/repo/io.github.pintofi.beanbook.expert_41.apk"
+    "apk": "https://f-droid.org/repo/io.github.pintofi.beanbook.expert_51.apk"
   },
   {
     "name": "Beat Feet",
@@ -2067,7 +2067,7 @@
   {
     "name": "Bible Lock Screen",
     "description": "Daily Bible verse on your lock screen wallpaper",
-    "apk": "https://f-droid.org/repo/com.daklok.biblelockscreen_12.apk"
+    "apk": "https://f-droid.org/repo/com.daklok.biblelockscreen_13.apk"
   },
   {
     "name": "Bible Notify",
@@ -2117,7 +2117,7 @@
   {
     "name": "Bike Radar",
     "description": "Overlay and audio alerts for BLE bike radars. Offline, no account, no cloud.",
-    "apk": "https://f-droid.org/repo/es.jjrh.bikeradar_42.apk"
+    "apk": "https://f-droid.org/repo/es.jjrh.bikeradar_44.apk"
   },
   {
     "name": "BikeBridge",
@@ -2197,7 +2197,7 @@
   {
     "name": "BinEd - Hex Editor",
     "description": "Editor for binary data (hex viewer/editor)",
-    "apk": "https://f-droid.org/repo/org.exbin.bined.editor.android_18.apk"
+    "apk": "https://f-droid.org/repo/org.exbin.bined.editor.android_19.apk"
   },
   {
     "name": "Biometric Bypass",
@@ -2372,12 +2372,12 @@
   {
     "name": "BlockAds: Clean Internet",
     "description": "Block ads & trackers system-wide. Firewall, SafeSearch, profiles",
-    "apk": "https://f-droid.org/repo/app.pwhs.blockads_51.apk"
+    "apk": "https://f-droid.org/repo/app.pwhs.blockads_56.apk"
   },
   {
     "name": "BlockDrop: Block Puzzle",
     "description": "Free and open source block-stacking puzzle game. Arrange falling shapes to clear",
-    "apk": "https://f-droid.org/repo/com.blockdrop.game_661.apk"
+    "apk": "https://f-droid.org/repo/com.blockdrop.game_671.apk"
   },
   {
     "name": "Blocker",
@@ -2572,7 +2572,7 @@
   {
     "name": "BombVault",
     "description": "Watch and open the BombVault backup servers you run yourself.",
-    "apk": "https://f-droid.org/repo/bombvault.halleluja.design_100600.apk"
+    "apk": "https://f-droid.org/repo/bombvault.halleluja.design_100602.apk"
   },
   {
     "name": "Bona vortaro",
@@ -2872,7 +2872,7 @@
   {
     "name": "Buddy",
     "description": "Claude Code, Codex, OpenCode, Antigravity or Grok in a chat bubble on your phone",
-    "apk": "https://f-droid.org/repo/app.buddy.assistant_209.apk"
+    "apk": "https://f-droid.org/repo/app.buddy.assistant_212.apk"
   },
   {
     "name": "Bugaoshan",
@@ -2887,7 +2887,7 @@
   {
     "name": "Buge App Manager",
     "description": "A powerful app manager for efficiently managing various apps and permissions",
-    "apk": "https://f-droid.org/repo/com.buge.appmanager_244.apk"
+    "apk": "https://f-droid.org/repo/com.buge.appmanager_250.apk"
   },
   {
     "name": "Buge Files",
@@ -3262,7 +3262,7 @@
   {
     "name": "Captain qBit",
     "description": "Control your qBittorrent server from your phone",
-    "apk": "https://f-droid.org/repo/dev.acamol.qbit_17.apk"
+    "apk": "https://f-droid.org/repo/dev.acamol.qbit_18.apk"
   },
   {
     "name": "Captain's Log",
@@ -3303,6 +3303,11 @@
     "name": "Caramelos",
     "description": "Casual game made with Libgdx",
     "apk": "https://f-droid.org/repo/com.dfzlv.gjjlt.caramelos_7.apk"
+  },
+  {
+    "name": "Caravella: Split Expenses",
+    "description": "Split group expenses and see who owes whom — private, offline, open source",
+    "apk": "https://f-droid.org/repo/io.caravella.egm_1391.apk"
   },
   {
     "name": "CarbonPanel",
@@ -3347,7 +3352,7 @@
   {
     "name": "CarrierPony",
     "description": "Private PGP messenger. End-to-end encrypted chat and file transfer, no account.",
-    "apk": "https://f-droid.org/repo/com.carrierpony.app_49.apk"
+    "apk": "https://f-droid.org/repo/com.carrierpony.app_51.apk"
   },
   {
     "name": "Carrion",
@@ -3357,7 +3362,7 @@
   {
     "name": "Cartes IGN",
     "description": "Discover France another way and witness the land's evolution",
-    "apk": "https://f-droid.org/repo/fr.ign.geoportail_30518.apk"
+    "apk": "https://f-droid.org/repo/fr.ign.geoportail_30519.apk"
   },
   {
     "name": "CarVita",
@@ -3377,12 +3382,12 @@
   {
     "name": "Casio G-Shock Smart Sync",
     "description": "Add smart functions to your Casio square BT G-Shock Watch.",
-    "apk": "https://f-droid.org/repo/org.avmedia.gshockGoogleSync_42925.apk"
+    "apk": "https://f-droid.org/repo/org.avmedia.gshockGoogleSync_42928.apk"
   },
   {
     "name": "CastBay",
     "description": "AirPlay and DLNA receiver for Android TVs, TV boxes, car displays and tablets",
-    "apk": "https://f-droid.org/repo/com.weenas.castbay_131.apk"
+    "apk": "https://f-droid.org/repo/com.weenas.castbay_132.apk"
   },
   {
     "name": "CastLab",
@@ -3412,7 +3417,7 @@
   {
     "name": "Catima — Loyalty Card Wallet",
     "description": "For your barcodes, memberships, loyalty programs, coupons and tickets.",
-    "apk": "https://f-droid.org/repo/me.hackerchick.catima_1001.apk"
+    "apk": "https://f-droid.org/repo/me.hackerchick.catima_1003.apk"
   },
   {
     "name": "CatShare",
@@ -3432,7 +3437,7 @@
   {
     "name": "CBG -- Clavierhaus BackGammon",
     "description": "The complete GNU Backgammon engine: play, coach, rollouts, career. Offline.",
-    "apk": "https://f-droid.org/repo/com.clavierhaus.gnubg_102.apk"
+    "apk": "https://f-droid.org/repo/com.clavierhaus.gnubg_103.apk"
   },
   {
     "name": "CBTAndroid",
@@ -3622,7 +3627,7 @@
   {
     "name": "Chogan",
     "description": "Offline games: chess, sudoku, solitaire, pool, air hockey and more. No ads.",
-    "apk": "https://f-droid.org/repo/io.github.choganhq.chogan_54.apk"
+    "apk": "https://f-droid.org/repo/io.github.choganhq.chogan_56.apk"
   },
   {
     "name": "Chompass - Calorie Tracker",
@@ -3716,13 +3721,13 @@
   },
   {
     "name": "Circadian Display",
-    "description": "Adaptive screen warmth and dimming curves for better evening comfort and sleep.",
-    "apk": "https://f-droid.org/repo/com.circadiandisplay.app_5.apk"
+    "description": "Adaptive screen warmth and dimming curves for better evening comfort.",
+    "apk": "https://f-droid.org/repo/com.circadiandisplay.app_7.apk"
   },
   {
     "name": "Circle to Share: Screenshots",
     "description": "Crop and share a screenshot from anywhere; nothing is saved unless you ask.",
-    "apk": "https://f-droid.org/repo/eu.woshicado.circletoshare_15.apk"
+    "apk": "https://f-droid.org/repo/eu.woshicado.circletoshare_16.apk"
   },
   {
     "name": "CircleToSearch App",
@@ -3747,7 +3752,7 @@
   {
     "name": "Citrine",
     "description": "Nostr relay for Android",
-    "apk": "https://f-droid.org/repo/com.greenart7c3.citrine_68.apk"
+    "apk": "https://f-droid.org/repo/com.greenart7c3.citrine_72.apk"
   },
   {
     "name": "CityZen",
@@ -3807,7 +3812,7 @@
   {
     "name": "Clavier Tuner",
     "description": "Piano tuning from the piano in front of you: measured, not assumed",
-    "apk": "https://f-droid.org/repo/at.clavierhaus.claviertuner_14.apk"
+    "apk": "https://f-droid.org/repo/at.clavierhaus.claviertuner_16.apk"
   },
   {
     "name": "ClaviRom",
@@ -3857,7 +3862,7 @@
   {
     "name": "Clementine Remote",
     "description": "Music player remote control",
-    "apk": "https://f-droid.org/repo/de.qspool.clementineremote_2117.apk"
+    "apk": "https://f-droid.org/repo/de.qspool.clementineremote_2129.apk"
   },
   {
     "name": "Clench Wallet",
@@ -4027,7 +4032,7 @@
   {
     "name": "CoinTrend: Private Crypto Tracker",
     "description": "Lightweight, fast and private cryptocurrencies monitor",
-    "apk": "https://f-droid.org/repo/com.cointrend_10302.apk"
+    "apk": "https://f-droid.org/repo/com.cointrend_10303.apk"
   },
   {
     "name": "Colemak Mod-DH Keyboard",
@@ -4142,7 +4147,7 @@
   {
     "name": "Complete Linux Installer",
     "description": "Run Ubuntu, Debian, Arch & Alpine with XFCE desktop & tabbed terminal. No root!",
-    "apk": "https://f-droid.org/repo/com.devwithzachary.completelinuxinstaller_16.apk"
+    "apk": "https://f-droid.org/repo/com.devwithzachary.completelinuxinstaller_17.apk"
   },
   {
     "name": "Complica4",
@@ -4247,7 +4252,7 @@
   {
     "name": "Contour",
     "description": "The easiest way to manage your dongle. Pick a profile, hold to send. Done.",
-    "apk": "https://f-droid.org/repo/io.github.chronosauros.contour_39.apk"
+    "apk": "https://f-droid.org/repo/io.github.chronosauros.contour_40.apk"
   },
   {
     "name": "Controller for QLC+",
@@ -4333,6 +4338,11 @@
     "name": "Counter",
     "description": "Tally counter that makes counting easier.",
     "apk": "https://f-droid.org/repo/me.tsukanov.counter_34.apk"
+  },
+  {
+    "name": "Counting Edge: Card Counter",
+    "description": "Blackjack card-counting trainer: 7 systems, true count, strategy chart, drills",
+    "apk": "https://f-droid.org/repo/com.vectorlogic.blackjackcounter_10.apk"
   },
   {
     "name": "Cover Fetcher",
@@ -4432,7 +4442,7 @@
   {
     "name": "Cryo",
     "description": "Personal finance by voice: forecast, cards, debts, budgets and goals",
-    "apk": "https://f-droid.org/repo/io.github.h3yk0.cryo_3.apk"
+    "apk": "https://f-droid.org/repo/io.github.h3yk0.cryo_5.apk"
   },
   {
     "name": "Crypto Prices",
@@ -4635,6 +4645,11 @@
     "apk": "https://f-droid.org/repo/io.dahliaos.calculator_21.apk"
   },
   {
+    "name": "Daily Crossword",
+    "description": "Solve classic crossword puzzles anytime! Daily challenges & offline mode",
+    "apk": "https://f-droid.org/repo/com.sidhant.dailycrossword_11.apk"
+  },
+  {
     "name": "Daily Diary",
     "description": "A diary that starts with a blank page every day",
     "apk": "https://f-droid.org/repo/com.voklen.daily_diary_15.apk"
@@ -4792,7 +4807,7 @@
   {
     "name": "DAVx⁵",
     "description": "CalDAV/CardDAV Synchronization and Client",
-    "apk": "https://f-droid.org/repo/at.bitfire.davdroid_405200002.apk"
+    "apk": "https://f-droid.org/repo/at.bitfire.davdroid_405200005.apk"
   },
   {
     "name": "DAVY - Daika Anime Viewer because YOLO",
@@ -4812,7 +4827,7 @@
   {
     "name": "Daybook Puzzles: Daily Sudoku",
     "description": "Daily sudoku, nonograms, word and logic puzzles. No ads, no account, offline.",
-    "apk": "https://f-droid.org/repo/com.joebywan.daybook_396.apk"
+    "apk": "https://f-droid.org/repo/com.joebywan.daybook_402.apk"
   },
   {
     "name": "DayCalcy",
@@ -4887,7 +4902,7 @@
   {
     "name": "DebForge",
     "description": "Download from TorBox, Real-Debrid, AllDebrid, Premiumize and Debrid-Link",
-    "apk": "https://f-droid.org/repo/com.abhinavxt.debforge_11000.apk"
+    "apk": "https://f-droid.org/repo/com.abhinavxt.debforge_11300.apk"
   },
   {
     "name": "Debitum",
@@ -4957,7 +4972,7 @@
   {
     "name": "Defang",
     "description": "Launcher that puts speed bumps between you and the apps engineered against you",
-    "apk": "https://f-droid.org/repo/com.defang.launcher_24.apk"
+    "apk": "https://f-droid.org/repo/com.defang.launcher_25.apk"
   },
   {
     "name": "DEfO ECH Apps",
@@ -5366,8 +5381,8 @@
   },
   {
     "name": "DNS Resolver",
-    "description": "Local DNS resolver, ad/tracker sinkhole, and traffic monitor",
-    "apk": "https://f-droid.org/repo/com.netshield.dns.psbdx_7.apk"
+    "description": "Local DNS resolver, firewall, ad/tracker blocker and traffic monitor",
+    "apk": "https://f-droid.org/repo/com.netshield.dns.psbdx_8.apk"
   },
   {
     "name": "DNS Toggle",
@@ -5427,7 +5442,7 @@
   {
     "name": "Dokuwiki Android",
     "description": "Access in local to your dokuwiki",
-    "apk": "https://f-droid.org/repo/com.fabienli.dokuwiki_81.apk"
+    "apk": "https://f-droid.org/repo/com.fabienli.dokuwiki_82.apk"
   },
   {
     "name": "DoliDroid",
@@ -5602,7 +5617,7 @@
   {
     "name": "Drinkable",
     "description": "Explore and create cocktails with ingredients from home.",
-    "apk": "https://f-droid.org/repo/com.moimob.drinkable_16000.apk"
+    "apk": "https://f-droid.org/repo/com.moimob.drinkable_16001.apk"
   },
   {
     "name": "drip period & cycle tracker",
@@ -5737,7 +5752,7 @@
   {
     "name": "DuckDuckGo Privacy Browser",
     "description": "Privacy, simplified",
-    "apk": "https://f-droid.org/repo/com.duckduckgo.mobile.android_52990000.apk"
+    "apk": "https://f-droid.org/repo/com.duckduckgo.mobile.android_53000000.apk"
   },
   {
     "name": "DuckRun",
@@ -5852,7 +5867,7 @@
   {
     "name": "Easter Eggs",
     "description": "Collections the Android release Easter Egg.",
-    "apk": "https://f-droid.org/repo/com.dede.android_eggs_80.apk"
+    "apk": "https://f-droid.org/repo/com.dede.android_eggs_81.apk"
   },
   {
     "name": "Easy Diary",
@@ -5937,7 +5952,7 @@
   {
     "name": "EBT New Note",
     "description": "Submit Euro bill note data to EuroBillTracker.com",
-    "apk": "https://f-droid.org/repo/com.marv42.ebt.newnote_9700.apk"
+    "apk": "https://f-droid.org/repo/com.marv42.ebt.newnote_9800.apk"
   },
   {
     "name": "Echo",
@@ -6042,7 +6057,7 @@
   {
     "name": "Element X - Secure Chat & Call",
     "description": "Sovereign. Seamless. On Matrix",
-    "apk": "https://f-droid.org/repo/io.element.android.x_202608001.apk"
+    "apk": "https://f-droid.org/repo/io.element.android.x_202608011.apk"
   },
   {
     "name": "Elements",
@@ -6062,7 +6077,7 @@
   {
     "name": "Elite Memo Pro",
     "description": "Write, draw, and keep notes with labels, checklists, and home-screen widgets.",
-    "apk": "https://f-droid.org/repo/com.deepanjanxyz.notepad_29.apk"
+    "apk": "https://f-droid.org/repo/com.deepanjanxyz.notepad_30.apk"
   },
   {
     "name": "ELM327 Emulator",
@@ -6112,7 +6127,7 @@
   {
     "name": "Enclavd",
     "description": "Personality Social Network",
-    "apk": "https://f-droid.org/repo/com.enclavd.app_2281.apk"
+    "apk": "https://f-droid.org/repo/com.enclavd.app_2291.apk"
   },
   {
     "name": "Encly: Encrypted Offline Notes",
@@ -6137,7 +6152,7 @@
   {
     "name": "Endless Sky",
     "description": "Android port of endless-sky space trading game.",
-    "apk": "https://f-droid.org/repo/com.github.thewierdnut.endless_mobile_61.apk"
+    "apk": "https://f-droid.org/repo/com.github.thewierdnut.endless_mobile_62.apk"
   },
   {
     "name": "Endoscope",
@@ -6162,7 +6177,7 @@
   {
     "name": "Enhanced Music Controller Lite",
     "description": "Remote controller for Onkyo devices",
-    "apk": "https://f-droid.org/repo/com.mkulesh.onpc_48.apk"
+    "apk": "https://f-droid.org/repo/com.mkulesh.onpc_49.apk"
   },
   {
     "name": "EnigmaDroid",
@@ -6192,7 +6207,7 @@
   {
     "name": "Ente Photos - Open source, end-to-end encrypted al",
     "description": "Ente Photos is an open source photos app, that provides end-to-end encrypted bac",
-    "apk": "https://f-droid.org/repo/io.ente.photos.fdroid_2317.apk"
+    "apk": "https://f-droid.org/repo/io.ente.photos.fdroid_2332.apk"
   },
   {
     "name": "Enthusiast Tea Timer",
@@ -6212,7 +6227,7 @@
   {
     "name": "EphemeralWorkProfile",
     "description": "Profile owner Android privacy app.",
-    "apk": "https://f-droid.org/repo/ephemeralwp.safespace_61.apk"
+    "apk": "https://f-droid.org/repo/ephemeralwp.safespace_62.apk"
   },
   {
     "name": "Episodes",
@@ -6222,7 +6237,7 @@
   {
     "name": "Episteme Reader",
     "description": "A document reader for PDF and E-Books",
-    "apk": "https://f-droid.org/repo/com.aryan.reader.oss_62.apk"
+    "apk": "https://f-droid.org/repo/com.aryan.reader.oss_64.apk"
   },
   {
     "name": "Epistolaire",
@@ -6432,7 +6447,7 @@
   {
     "name": "Exclave",
     "description": "Proxy client",
-    "apk": "https://f-droid.org/repo/com.github.dyhkwong.sagernet_2076.apk"
+    "apk": "https://f-droid.org/repo/com.github.dyhkwong.sagernet_2081.apk"
   },
   {
     "name": "Exercise Reminders",
@@ -6772,7 +6787,7 @@
   {
     "name": "FeedFlow - RSS Feed Reader",
     "description": "Minimal RSS reader with offline reading, reader mode & flexible sync options.",
-    "apk": "https://f-droid.org/repo/com.prof18.feedflow_6230.apk"
+    "apk": "https://f-droid.org/repo/com.prof18.feedflow_6236.apk"
   },
   {
     "name": "Feedora",
@@ -6827,7 +6842,7 @@
   {
     "name": "Fennec F-Droid",
     "description": "Browse the web",
-    "apk": "https://f-droid.org/repo/org.mozilla.fennec_fdroid_1590100.apk"
+    "apk": "https://f-droid.org/repo/org.mozilla.fennec_fdroid_1600000.apk"
   },
   {
     "name": "Ferngeist",
@@ -6902,7 +6917,7 @@
   {
     "name": "FilePipe: Auto Files Organizer",
     "description": "Your files, your rules. Automatically sort and move media with smart rules.",
-    "apk": "https://f-droid.org/repo/dev.bikram.filepipe.gh_31000.apk"
+    "apk": "https://f-droid.org/repo/dev.bikram.filepipe.gh_31001.apk"
   },
   {
     "name": "Files",
@@ -7072,7 +7087,7 @@
   {
     "name": "FitBuddy",
     "description": "AI calorie & workout tracker with region-aware diets — log by photo or text",
-    "apk": "https://f-droid.org/repo/com.anant.fitbuddy_85.apk"
+    "apk": "https://f-droid.org/repo/com.anant.fitbuddy_86.apk"
   },
   {
     "name": "FitForge",
@@ -7142,7 +7157,7 @@
   {
     "name": "Flash Deck",
     "description": "A simple and easy to use flash card to help you study",
-    "apk": "https://f-droid.org/repo/m.co.rh.id.a_flash_deck_63.apk"
+    "apk": "https://f-droid.org/repo/m.co.rh.id.a_flash_deck_64.apk"
   },
   {
     "name": "Flashbyte",
@@ -7277,7 +7292,7 @@
   {
     "name": "Fluffy",
     "description": "A TV friendly file manager and archive viewer",
-    "apk": "https://f-droid.org/repo/app.fluffy_957.apk"
+    "apk": "https://f-droid.org/repo/app.fluffy_967.apk"
   },
   {
     "name": "Fluffyboard",
@@ -7302,7 +7317,7 @@
   {
     "name": "Flux - Local Video Player",
     "description": "Modern local video player and library for your movies, TV shows, and anime.",
-    "apk": "https://f-droid.org/repo/com.mskd.flux_39.apk"
+    "apk": "https://f-droid.org/repo/com.mskd.flux_40.apk"
   },
   {
     "name": "Flux News",
@@ -7477,7 +7492,7 @@
   {
     "name": "Forkray",
     "description": "A V2Ray client for Android, forked from v2rayNG and built from source",
-    "apk": "https://f-droid.org/repo/io.github.acidefluorhydrique.v2rayng_5075401.apk"
+    "apk": "https://f-droid.org/repo/io.github.acidefluorhydrique.v2rayng_5075501.apk"
   },
   {
     "name": "Forkyz",
@@ -7667,7 +7682,7 @@
   {
     "name": "FPS Meter",
     "description": "Lightweight real-time FPS overlay and game performance monitor",
-    "apk": "https://f-droid.org/repo/com.rdevzph.fpsmeter_26.apk"
+    "apk": "https://f-droid.org/repo/com.rdevzph.fpsmeter_28.apk"
   },
   {
     "name": "Fractals by Girino FOSS",
@@ -7752,7 +7767,7 @@
   {
     "name": "FreeOTP+",
     "description": "Two-factor authenticator (2FA) with one-time password protocols (OTP)",
-    "apk": "https://f-droid.org/repo/org.liberty.android.freeotpplus_26.apk"
+    "apk": "https://f-droid.org/repo/org.liberty.android.freeotpplus_27.apk"
   },
   {
     "name": "FreePaint",
@@ -7877,7 +7892,7 @@
   {
     "name": "Fulguris Web Browser",
     "description": "Fast, customizable with sessions, ad blocking & privacy features",
-    "apk": "https://f-droid.org/repo/net.slions.fulguris.full.fdroid_261.apk"
+    "apk": "https://f-droid.org/repo/net.slions.fulguris.full.fdroid_264.apk"
   },
   {
     "name": "Full colemak",
@@ -8062,12 +8077,12 @@
   {
     "name": "Gem Wallet: Bitcoin, USDT, BNB",
     "description": "Secure crypto wallet for 100+ blockchains: Bitcoin, USDT, ETH, Solana, and more.",
-    "apk": "https://f-droid.org/repo/com.gemwallet.android_908.apk"
+    "apk": "https://f-droid.org/repo/com.gemwallet.android_913.apk"
   },
   {
     "name": "geminiAssist",
     "description": "WebView wrapper for Google Gemini",
-    "apk": "https://f-droid.org/repo/io.github.acidefluorhydrique.geminiassist_3.apk"
+    "apk": "https://f-droid.org/repo/io.github.acidefluorhydrique.geminiassist_4.apk"
   },
   {
     "name": "Gendie - Grammatical Gender Trainer",
@@ -8182,7 +8197,7 @@
   {
     "name": "Ghost — Onion Search",
     "description": "Tor onion search aggregator. Privacy-first, RAM-only, no tracking.",
-    "apk": "https://f-droid.org/repo/org.darknetcrawler.mobile_14.apk"
+    "apk": "https://f-droid.org/repo/org.darknetcrawler.mobile_15.apk"
   },
   {
     "name": "Giant Stopwatch",
@@ -8557,7 +8572,7 @@
   {
     "name": "Grit: Habit Tracker, ToDo List",
     "description": "Simple to-do list & habit tracker with streaks, analytics and widgets",
-    "apk": "https://f-droid.org/repo/com.shub39.grit_6400.apk"
+    "apk": "https://f-droid.org/repo/com.shub39.grit_6410.apk"
   },
   {
     "name": "Groce",
@@ -8667,7 +8682,7 @@
   {
     "name": "Gymbro",
     "description": "Private workout tracking with clear progress stats.",
-    "apk": "https://f-droid.org/repo/com.brokenpip3.gymbro_5.apk"
+    "apk": "https://f-droid.org/repo/com.brokenpip3.gymbro_6.apk"
   },
   {
     "name": "GymLog",
@@ -8682,7 +8697,7 @@
   {
     "name": "GymMane",
     "description": "Dark, offline gym log. Tap the muscle, log your sets, watch your numbers move.",
-    "apk": "https://f-droid.org/repo/com.gymmane.app_131.apk"
+    "apk": "https://f-droid.org/repo/com.gymmane.app_133.apk"
   },
   {
     "name": "GymRoutines",
@@ -8862,7 +8877,7 @@
   {
     "name": "Haven SSH Client",
     "description": "SSH terminal, Wayland desktop, VNC/RDP, cloud storage & SFTP for Android",
-    "apk": "https://f-droid.org/repo/sh.haven.app_9771.apk"
+    "apk": "https://f-droid.org/repo/sh.haven.app_9821.apk"
   },
   {
     "name": "Hawaiian for AnySoftKeyboard",
@@ -8952,7 +8967,7 @@
   {
     "name": "Hebrew Calendar",
     "description": "Hebrew date, holidays, zmanim and Omer count on your lockscreen",
-    "apk": "https://f-droid.org/repo/com.hebrewcal_28.apk"
+    "apk": "https://f-droid.org/repo/com.hebrewcal_30.apk"
   },
   {
     "name": "Hebrew Calendar",
@@ -9142,7 +9157,7 @@
   {
     "name": "HomeTiles",
     "description": "Big, calm home screen with phone and messages built in",
-    "apk": "https://f-droid.org/repo/dev.kicker.hometiles_15.apk"
+    "apk": "https://f-droid.org/repo/dev.kicker.hometiles_16.apk"
   },
   {
     "name": "Hoop Draw",
@@ -9462,7 +9477,7 @@
   {
     "name": "Immich Uploader",
     "description": "App that can upload media files to your Immich instance.",
-    "apk": "https://f-droid.org/repo/com.exner.tools.immichuploader_23.apk"
+    "apk": "https://f-droid.org/repo/com.exner.tools.immichuploader_24.apk"
   },
   {
     "name": "Immich Wear",
@@ -9597,7 +9612,7 @@
   {
     "name": "InstaDownload",
     "description": "Download Instagram media to your device",
-    "apk": "https://f-droid.org/repo/com.vakarux.instadownload_20.apk"
+    "apk": "https://f-droid.org/repo/com.vakarux.instadownload_21.apk"
   },
   {
     "name": "InstaLate",
@@ -9687,7 +9702,7 @@
   {
     "name": "Invoice Ninja",
     "description": "Invoice clients, accept payments, track expenses and billable time",
-    "apk": "https://f-droid.org/repo/com.invoiceninja.admin_331.apk"
+    "apk": "https://f-droid.org/repo/com.invoiceninja.admin_341.apk"
   },
   {
     "name": "Ion Launcher",
@@ -9947,7 +9962,7 @@
   {
     "name": "JemRec",
     "description": "Records phone, WhatsApp, Telegram, Viber and Meet calls, both sides, no root",
-    "apk": "https://f-droid.org/repo/com.jemcik.jemrec_10100.apk"
+    "apk": "https://f-droid.org/repo/com.jemcik.jemrec_10201.apk"
   },
   {
     "name": "Jerboa for Lemmy",
@@ -10022,7 +10037,7 @@
   {
     "name": "Jotdown",
     "description": "Offline PDF reader with OCR and academic annotations.",
-    "apk": "https://f-droid.org/repo/br.com.jotdown_43.apk"
+    "apk": "https://f-droid.org/repo/br.com.jotdown_44.apk"
   },
   {
     "name": "Journal",
@@ -10172,7 +10187,7 @@
   {
     "name": "Kairos",
     "description": "You capture. Kairos decides. A to-do list that sorts itself.",
-    "apk": "https://f-droid.org/repo/com.skohscripts.kairos_40100.apk"
+    "apk": "https://f-droid.org/repo/com.skohscripts.kairos_4020099.apk"
   },
   {
     "name": "Kaku",
@@ -10327,7 +10342,7 @@
   {
     "name": "KeePassDX Passkey Vault",
     "description": "Manage Passkey / Password in a local and open-source vault",
-    "apk": "https://f-droid.org/repo/com.kunzisoft.keepass.libre_45500.apk"
+    "apk": "https://f-droid.org/repo/com.kunzisoft.keepass.libre_45600.apk"
   },
   {
     "name": "KeePassVault",
@@ -10382,7 +10397,7 @@
   {
     "name": "Key Mapper",
     "description": "Make shortcuts for ANYTHING! Remap volume, power, keyboard, or floating buttons!",
-    "apk": "https://f-droid.org/repo/io.github.sds100.keymapper_288.apk"
+    "apk": "https://f-droid.org/repo/io.github.sds100.keymapper_292.apk"
   },
   {
     "name": "Key Mapper GUI Keyboard",
@@ -10407,7 +10422,7 @@
   {
     "name": "Keyholm",
     "description": "Single-device passkeys on secure hardware",
-    "apk": "https://f-droid.org/repo/app.keyholm_6.apk"
+    "apk": "https://f-droid.org/repo/app.keyholm_7.apk"
   },
   {
     "name": "Keyoxide",
@@ -10545,6 +10560,11 @@
     "apk": "https://f-droid.org/repo/io.github.drumber.kitsune_40.apk"
   },
   {
+    "name": "Kiwix",
+    "description": "Offline Wikipedia reader",
+    "apk": "https://f-droid.org/repo/org.kiwix.kiwixmobile.standalone_7231955.apk"
+  },
+  {
     "name": "Klick'r - Smart AutoClicker",
     "description": "Automating clicks based on what is displayed",
     "apk": "https://f-droid.org/repo/com.buzbuz.smartautoclicker_1000001.apk"
@@ -10567,7 +10587,7 @@
   {
     "name": "KnightLoader",
     "description": "Remote control for the KnightLoader download manager you host yourself.",
-    "apk": "https://f-droid.org/repo/knightloader.halleluja.design_20803.apk"
+    "apk": "https://f-droid.org/repo/knightloader.halleluja.design_20903.apk"
   },
   {
     "name": "KnightStalker",
@@ -10912,7 +10932,7 @@
   {
     "name": "LatentJam",
     "description": "Local music player with an on-device recommender. No account, no network.",
-    "apk": "https://f-droid.org/repo/io.github.nikitasud.latentjam.kmp_9.apk"
+    "apk": "https://f-droid.org/repo/io.github.nikitasud.latentjam.kmp_13.apk"
   },
   {
     "name": "Latin Defense",
@@ -11007,7 +11027,7 @@
   {
     "name": "LeanType",
     "description": "Private, customizable open-source keyboard with smart productivity tools",
-    "apk": "https://f-droid.org/repo/com.leanbitlab.leantype_4320.apk"
+    "apk": "https://f-droid.org/repo/com.leanbitlab.leantype_4340.apk"
   },
   {
     "name": "Learn Math",
@@ -11092,7 +11112,7 @@
   {
     "name": "Let Me Downgrade",
     "description": "Add support for downgrading apps on Android 12 through 17.",
-    "apk": "https://f-droid.org/repo/com.berdik.letmedowngrade_9.apk"
+    "apk": "https://f-droid.org/repo/com.berdik.letmedowngrade_10.apk"
   },
   {
     "name": "Let's Bend: Harmonica Tuner",
@@ -11107,7 +11127,7 @@
   {
     "name": "Levyra",
     "description": "Native music streaming, playback, lyrics, downloads, and private insights",
-    "apk": "https://f-droid.org/repo/com.luc4n3x.levyra_3010300.apk"
+    "apk": "https://f-droid.org/repo/com.luc4n3x.levyra_3020100.apk"
   },
   {
     "name": "Lexica",
@@ -11217,7 +11237,7 @@
   {
     "name": "LibreNotes",
     "description": "Private, self-hosted, end-to-end encrypted note-taking.",
-    "apk": "https://f-droid.org/repo/dev.librenotes.app_11.apk"
+    "apk": "https://f-droid.org/repo/dev.librenotes.app_12.apk"
   },
   {
     "name": "LibreOffice 2024 Schedule",
@@ -11232,7 +11252,7 @@
   {
     "name": "Librera Reader",
     "description": "Book and PDF reader",
-    "apk": "https://f-droid.org/repo/com.foobnix.pro.pdf.reader_7571.apk"
+    "apk": "https://f-droid.org/repo/com.foobnix.pro.pdf.reader_7587.apk"
   },
   {
     "name": "LibreRandonaut",
@@ -11297,7 +11317,7 @@
   {
     "name": "Life Dashboard",
     "description": "Health Connect and screen time to Home Assistant, MQTT or webhooks. No account.",
-    "apk": "https://f-droid.org/repo/com.owen282000.lifedashboard_13001.apk"
+    "apk": "https://f-droid.org/repo/com.owen282000.lifedashboard_13100.apk"
   },
   {
     "name": "Life RPG",
@@ -11447,7 +11467,7 @@
   {
     "name": "Linwood Butterfly Nightly",
     "description": "Take notes, draw freely, and organize ideas across an endless workspace",
-    "apk": "https://f-droid.org/repo/dev.linwood.butterfly.nightly_203.apk"
+    "apk": "https://f-droid.org/repo/dev.linwood.butterfly.nightly_205.apk"
   },
   {
     "name": "Linwood Flow Nightly",
@@ -11467,12 +11487,12 @@
   {
     "name": "Liseur",
     "description": "A modern, open-source EPUB reader with powerful reading features.",
-    "apk": "https://f-droid.org/repo/com.chmouel.liseur_71.apk"
+    "apk": "https://f-droid.org/repo/com.chmouel.liseur_81.apk"
   },
   {
     "name": "Lissen: Audiobookshelf client",
     "description": "Clean Audiobookshelf Player",
-    "apk": "https://f-droid.org/repo/org.grakovne.lissen_11301.apk"
+    "apk": "https://f-droid.org/repo/org.grakovne.lissen_11302.apk"
   },
   {
     "name": "LISTEN.moe",
@@ -11597,7 +11617,7 @@
   {
     "name": "Local Player",
     "description": "Modern local music player with word-by-word synchronized lyrics support.",
-    "apk": "https://f-droid.org/repo/com.cvc953.localplayer_12.apk"
+    "apk": "https://f-droid.org/repo/com.cvc953.localplayer_13.apk"
   },
   {
     "name": "LocalCrop",
@@ -11612,7 +11632,7 @@
   {
     "name": "LocalSend",
     "description": "Cross-Platform file sharing solution via WiFi.",
-    "apk": "https://f-droid.org/repo/org.localsend.localsend_app_601.apk"
+    "apk": "https://f-droid.org/repo/org.localsend.localsend_app_602.apk"
   },
   {
     "name": "LocalSend Kotlin",
@@ -12037,7 +12057,7 @@
   {
     "name": "Macrion",
     "description": "Screen-aware Android automation, independently developed from Klick'r",
-    "apk": "https://f-droid.org/repo/io.github.vibhor1102.macrion_170001.apk"
+    "apk": "https://f-droid.org/repo/io.github.vibhor1102.macrion_180001.apk"
   },
   {
     "name": "MacroBandit",
@@ -12052,12 +12072,12 @@
   {
     "name": "Mage",
     "description": "Android GUI for age file encryption, built on kage.",
-    "apk": "https://f-droid.org/repo/dev.mage.age_9.apk"
+    "apk": "https://f-droid.org/repo/dev.mage.age_10.apk"
   },
   {
     "name": "Mages",
     "description": "Experimental Matrix client made using Compose Multiplatform (and Rust).",
-    "apk": "https://f-droid.org/repo/org.mlm.mages_1838.apk"
+    "apk": "https://f-droid.org/repo/org.mlm.mages_1848.apk"
   },
   {
     "name": "Magisk",
@@ -12087,7 +12107,7 @@
   {
     "name": "Mahjong Solitaire",
     "description": "Classic tile-matching puzzles without interruptions, tracking, or ads.",
-    "apk": "https://f-droid.org/repo/com.sidhant.mahjong_51.apk"
+    "apk": "https://f-droid.org/repo/com.sidhant.mahjong_61.apk"
   },
   {
     "name": "Mahjong Solitaire",
@@ -12182,7 +12202,7 @@
   {
     "name": "maripànaTokana",
     "description": "Weather app showing metric and imperial units side by side in 8 languages",
-    "apk": "https://f-droid.org/repo/orinasa.njarasoa.maripanatokana_194.apk"
+    "apk": "https://f-droid.org/repo/orinasa.njarasoa.maripanatokana_195.apk"
   },
   {
     "name": "Markdown Editor",
@@ -12212,7 +12232,7 @@
   {
     "name": "Markleaf",
     "description": "Local-first Markdown notes with tags, search, and file export",
-    "apk": "https://f-droid.org/repo/com.markleaf.notes_189.apk"
+    "apk": "https://f-droid.org/repo/com.markleaf.notes_190.apk"
   },
   {
     "name": "Markor",
@@ -12302,7 +12322,7 @@
   {
     "name": "Match 3",
     "description": "Minimal and open-source Match-3 puzzle game",
-    "apk": "https://f-droid.org/repo/com.sidhant.match3_141.apk"
+    "apk": "https://f-droid.org/repo/com.sidhant.match3_151.apk"
   },
   {
     "name": "MateDroid",
@@ -12332,7 +12352,7 @@
   {
     "name": "Materialious",
     "description": "Modern material design for YouTube and Invidious.",
-    "apk": "https://f-droid.org/repo/us.materialio.app_292.apk"
+    "apk": "https://f-droid.org/repo/us.materialio.app_294.apk"
   },
   {
     "name": "Materialistic Nouveau",
@@ -12387,7 +12407,7 @@
   {
     "name": "Mattermost Beta",
     "description": "Secure, self-hosted workplace messaging",
-    "apk": "https://f-droid.org/repo/com.mattermost.rnbeta_82701.apk"
+    "apk": "https://f-droid.org/repo/com.mattermost.rnbeta_83201.apk"
   },
   {
     "name": "Mauth",
@@ -12530,7 +12550,7 @@
     "apk": "https://f-droid.org/repo/com.srkovnar.mediadatefix_6.apk"
   },
   {
-    "name": "MediaDateFix",
+    "name": "MediaDateFix Legacy",
     "description": "Put your photos back in the correct order!",
     "apk": "https://f-droid.org/repo/com.srkovnar.mediadatefixlegacy_7.apk"
   },
@@ -12712,7 +12732,7 @@
   {
     "name": "Meron Mail: Email & RSS",
     "description": "Email with a unified inbox, kanban boards, chat views and an RSS feed reader.",
-    "apk": "https://f-droid.org/repo/jp.nonbili.meron_51.apk"
+    "apk": "https://f-droid.org/repo/jp.nonbili.meron_52.apk"
   },
   {
     "name": "MESH",
@@ -12752,7 +12772,7 @@
   {
     "name": "Message487",
     "description": "Forward Android notifications, images and SMS to n8n or your webhook",
-    "apk": "https://f-droid.org/repo/life.andre.message487_7.apk"
+    "apk": "https://f-droid.org/repo/life.andre.message487_8.apk"
   },
   {
     "name": "Messages",
@@ -12792,7 +12812,7 @@
   {
     "name": "MeteoCompare",
     "description": "Compare 21 weather models, 10-day forecasts, local alerts and detailed charts.",
-    "apk": "https://f-droid.org/repo/com.meteocompare.app_53.apk"
+    "apk": "https://f-droid.org/repo/com.meteocompare.app_55.apk"
   },
   {
     "name": "Meteocool - Rain radar",
@@ -12871,8 +12891,8 @@
   },
   {
     "name": "Micro REPL",
-    "description": "MicroPython IDE",
-    "apk": "https://f-droid.org/repo/micro.repl.ma7moud3ly_13.apk"
+    "description": "MicroPython IDE: live REPL, file explorer and code editor for your USB board",
+    "apk": "https://f-droid.org/repo/micro.repl.ma7moud3ly_14.apk"
   },
   {
     "name": "Micro Timer",
@@ -12947,7 +12967,7 @@
   {
     "name": "Mihrab: The Muslim Companion",
     "description": "Prayer times matching Diyanet, Kemenag & more to the minute. Quran, dua, qibla.",
-    "apk": "https://f-droid.org/repo/com.prayer_times_296.apk"
+    "apk": "https://f-droid.org/repo/com.prayer_times_299.apk"
   },
   {
     "name": "MileLog",
@@ -12962,7 +12982,7 @@
   {
     "name": "Milki Launcher",
     "description": "Android launcher with multi-source search",
-    "apk": "https://f-droid.org/repo/com.milki.launcher_10200.apk"
+    "apk": "https://f-droid.org/repo/com.milki.launcher_10301.apk"
   },
   {
     "name": "Mill",
@@ -13267,7 +13287,7 @@
   {
     "name": "Monica F-Droid",
     "description": "Open-source password manager: local encryption, autofill, TOTP, Passkey",
-    "apk": "https://f-droid.org/repo/takagi.ru.monica.fdroid_34.apk"
+    "apk": "https://f-droid.org/repo/takagi.ru.monica.fdroid_35.apk"
   },
   {
     "name": "Monkeyboard Keystone Radio",
@@ -13302,7 +13322,7 @@
   {
     "name": "Monostr",
     "description": "Nostr with Monero tips. No Lightning, no custodian, no wallet inside.",
-    "apk": "https://f-droid.org/repo/com.monostr.app_3800.apk"
+    "apk": "https://f-droid.org/repo/com.monostr.app_4100.apk"
   },
   {
     "name": "MonsterMusic",
@@ -13387,7 +13407,7 @@
   {
     "name": "motd",
     "description": "Native IRC chat with history, themes, soju and ZNC support",
-    "apk": "https://f-droid.org/repo/io.github.trevarj.motd_24002.apk"
+    "apk": "https://f-droid.org/repo/io.github.trevarj.motd_26000.apk"
   },
   {
     "name": "Motion Eye",
@@ -13592,7 +13612,7 @@
   {
     "name": "MusicSearch",
     "description": "MusicSearch is an app for browsing songs, artists, and anything related to them",
-    "apk": "https://f-droid.org/repo/io.github.lydavid.musicsearch_1008.apk"
+    "apk": "https://f-droid.org/repo/io.github.lydavid.musicsearch_1011.apk"
   },
   {
     "name": "Musify",
@@ -13637,7 +13657,7 @@
   {
     "name": "My Expenses",
     "description": "Easy to use personal finance manager: rich functionality and Open Source",
-    "apk": "https://f-droid.org/repo/org.totschnig.myexpenses_887.apk"
+    "apk": "https://f-droid.org/repo/org.totschnig.myexpenses_889.apk"
   },
   {
     "name": "My Leaf",
@@ -13792,7 +13812,7 @@
   {
     "name": "Navi",
     "description": "Offline-first navigation with terrain-aware eco routing",
-    "apk": "https://f-droid.org/repo/no.navi.app_33.apk"
+    "apk": "https://f-droid.org/repo/no.navi.app_35.apk"
   },
   {
     "name": "Navit",
@@ -13812,7 +13832,12 @@
   {
     "name": "NC Collectives",
     "description": "Unofficial Android client for Nextcloud Collectives wiki notebooks.",
-    "apk": "https://f-droid.org/repo/com.megamaced.nccollectives_40.apk"
+    "apk": "https://f-droid.org/repo/com.megamaced.nccollectives_44.apk"
+  },
+  {
+    "name": "NC Media Provider",
+    "description": "Your Nextcloud photos and albums in Android's photo picker, in every app",
+    "apk": "https://f-droid.org/repo/com.keithvassallo.ncmediaprovider_2.apk"
   },
   {
     "name": "NCarousel",
@@ -13862,7 +13887,7 @@
   {
     "name": "NekoVideo",
     "description": "Open-source local video player with folders, private content and DLNA cast",
-    "apk": "https://f-droid.org/repo/com.nkls.nekovideo_44.apk"
+    "apk": "https://f-droid.org/repo/com.nkls.nekovideo_45.apk"
   },
   {
     "name": "Neo Backup",
@@ -13957,7 +13982,7 @@
   {
     "name": "Network Survey",
     "description": "Survey cellular, Wi-Fi, Bluetooth and GNSS, then log, stream or upload the data",
-    "apk": "https://f-droid.org/repo/com.craxiom.networksurvey_115.apk"
+    "apk": "https://f-droid.org/repo/com.craxiom.networksurvey_118.apk"
   },
   {
     "name": "Network Tester",
@@ -14012,7 +14037,7 @@
   {
     "name": "NewsBlur - News reader",
     "description": "News reader",
-    "apk": "https://f-droid.org/repo/com.newsblur_301.apk"
+    "apk": "https://f-droid.org/repo/com.newsblur_303.apk"
   },
   {
     "name": "NexNode for Linode Cloud",
@@ -14022,7 +14047,7 @@
   {
     "name": "Nexpill",
     "description": "Medication reminders that arrive on time. No account, no internet.",
-    "apk": "https://f-droid.org/repo/com.superdavelab.nexpill_8001.apk"
+    "apk": "https://f-droid.org/repo/com.superdavelab.nexpill_8011.apk"
   },
   {
     "name": "Next Actualités informatiques",
@@ -14145,6 +14170,11 @@
     "apk": "https://f-droid.org/repo/com.surfaceocean.nexttraceroute_15.apk"
   },
   {
+    "name": "Nexus",
+    "description": "A simple and user-friendly Matrix client",
+    "apk": "https://f-droid.org/repo/nexus.federated.nexus_101042999.apk"
+  },
+  {
     "name": "Nexus Command Center",
     "description": "One Life Score for finance, fitness, study, work and habits",
     "apk": "https://f-droid.org/repo/com.limecore.nexus_45.apk"
@@ -14222,12 +14252,12 @@
   {
     "name": "NicotinD",
     "description": "Stream and organise your own self-hosted music library",
-    "apk": "https://f-droid.org/repo/ar.kevinroberts.nicotind_8132.apk"
+    "apk": "https://f-droid.org/repo/ar.kevinroberts.nicotind_8135.apk"
   },
   {
     "name": "NicotinD TV",
     "description": "Android TV player for your self-hosted NicotinD music server",
-    "apk": "https://f-droid.org/repo/ar.kevinroberts.nicotind.tv_8132.apk"
+    "apk": "https://f-droid.org/repo/ar.kevinroberts.nicotind.tv_8135.apk"
   },
   {
     "name": "NiDeau",
@@ -14442,7 +14472,7 @@
   {
     "name": "Nope Remote",
     "description": "Universal IR & Android TV remote control with custom remotes, buttons & macros.",
-    "apk": "https://f-droid.org/repo/com.monuk7735.nope.remote_24.apk"
+    "apk": "https://f-droid.org/repo/com.monuk7735.nope.remote_25.apk"
   },
   {
     "name": "Noppa Dice Roller",
@@ -14602,7 +14632,7 @@
   {
     "name": "NouTube",
     "description": "YouTube and YouTube Music in a single app. No ads, plays in the background.",
-    "apk": "https://f-droid.org/repo/jp.nonbili.noutube_8403.apk"
+    "apk": "https://f-droid.org/repo/jp.nonbili.noutube_8603.apk"
   },
   {
     "name": "Nov Open Reader",
@@ -14657,7 +14687,7 @@
   {
     "name": "Nudge",
     "description": "Privacy-first app blocker with breathing exercises and delay-to-open",
-    "apk": "https://f-droid.org/repo/dev.astraedus.nudge_78.apk"
+    "apk": "https://f-droid.org/repo/dev.astraedus.nudge_79.apk"
   },
   {
     "name": "Null Plate",
@@ -14817,7 +14847,7 @@
   {
     "name": "OctoLab",
     "description": "Unofficial GitLab client for gitlab.com and self-hosted instances",
-    "apk": "https://f-droid.org/repo/com.secninjaz.octolab_225.apk"
+    "apk": "https://f-droid.org/repo/com.secninjaz.octolab_226.apk"
   },
   {
     "name": "Odeon",
@@ -14847,7 +14877,7 @@
   {
     "name": "Offi",
     "description": "King of public transit planning!",
-    "apk": "https://f-droid.org/repo/de.schildbach.oeffi_140008.apk"
+    "apk": "https://f-droid.org/repo/de.schildbach.oeffi_140009.apk"
   },
   {
     "name": "Office Break",
@@ -14862,7 +14892,7 @@
   {
     "name": "Offline Currency Converter",
     "description": "Offline currency converter with exchange rates, charts, and widget",
-    "apk": "https://f-droid.org/repo/com.offlinecurrencyconverter.app_9.apk"
+    "apk": "https://f-droid.org/repo/com.offlinecurrencyconverter.app_10.apk"
   },
   {
     "name": "Offline GPX",
@@ -14902,7 +14932,7 @@
   {
     "name": "Oinkoin",
     "description": "Oinkoin Money Manager makes managing personal finances easy and secure.",
-    "apk": "https://f-droid.org/repo/com.github.emavgl.piggybankpro_7159001.apk"
+    "apk": "https://f-droid.org/repo/com.github.emavgl.piggybankpro_7160001.apk"
   },
   {
     "name": "Ojo RTSP IP Camera viewer",
@@ -14927,7 +14957,7 @@
   {
     "name": "Oksigenia SOS",
     "description": "Smart safety and distress alerts with fall and inactivity detection.",
-    "apk": "https://f-droid.org/repo/com.oksigenia.oksigenia_sos_430001.apk"
+    "apk": "https://f-droid.org/repo/com.oksigenia.oksigenia_sos_431001.apk"
   },
   {
     "name": "Olauncher",
@@ -15202,7 +15232,7 @@
   {
     "name": "Open Sudoku",
     "description": "Open Sudoku is an Open Source Sudoku game.",
-    "apk": "https://f-droid.org/repo/org.moire.opensudoku_20260923.apk"
+    "apk": "https://f-droid.org/repo/org.moire.opensudoku_20261003.apk"
   },
   {
     "name": "Open Surge: retro game engine",
@@ -15277,7 +15307,7 @@
   {
     "name": "OpenCloud",
     "description": "File Sync, Workspaces, Smart Search & Web Office",
-    "apk": "https://f-droid.org/repo/eu.opencloud.android_11.apk"
+    "apk": "https://f-droid.org/repo/eu.opencloud.android_15.apk"
   },
   {
     "name": "OpenComicVine",
@@ -15570,6 +15600,11 @@
     "apk": "https://f-droid.org/repo/de.kromke.andreas.opus1musicplayer_75.apk"
   },
   {
+    "name": "Oracle of Mary",
+    "description": "Daily spiritual guidance by the Virgin Mary — 33 cards, prayers, journal.",
+    "apk": "https://f-droid.org/repo/com.kim.oraclemarie_8.apk"
+  },
+  {
     "name": "Ordunte: Karrantza weather",
     "description": "Weather at your location and four hyperlocal Karrantza/Ordunte sections",
     "apk": "https://f-droid.org/repo/eus.ordunte.app_4.apk"
@@ -15647,7 +15682,7 @@
   {
     "name": "Osmium",
     "description": "Privacy-first offline TOTP/HOTP authenticator",
-    "apk": "https://f-droid.org/repo/com.safekey.authenticator_941.apk"
+    "apk": "https://f-droid.org/repo/com.safekey.authenticator_942.apk"
   },
   {
     "name": "Osmosis",
@@ -15682,7 +15717,7 @@
   {
     "name": "OTG Master",
     "description": "Mount VeraCrypt, LUKS, BitLocker and APFS USB drives on non-rooted Android",
-    "apk": "https://f-droid.org/repo/app.fayaz.otgmaster_50.apk"
+    "apk": "https://f-droid.org/repo/app.fayaz.otgmaster_51.apk"
   },
   {
     "name": "Otic",
@@ -15697,7 +15732,7 @@
   {
     "name": "Oubliettes",
     "description": "Dungeon logic puzzle: find the walls from the row and column counts",
-    "apk": "https://f-droid.org/repo/io.github.all3f0r1.oubliettes_10.apk"
+    "apk": "https://f-droid.org/repo/io.github.all3f0r1.oubliettes_14.apk"
   },
   {
     "name": "OUI Lookup and Database",
@@ -15752,12 +15787,12 @@
   {
     "name": "OwnTracks",
     "description": "Your location companion",
-    "apk": "https://f-droid.org/repo/org.owntracks.android_420506008.apk"
+    "apk": "https://f-droid.org/repo/org.owntracks.android_420507014.apk"
   },
   {
     "name": "oxproxion",
     "description": "Chat with OpenRouter, Ollama, LM Studio and llama.cpp AI models",
-    "apk": "https://f-droid.org/repo/io.github.stardomains3.oxproxion_250.apk"
+    "apk": "https://f-droid.org/repo/io.github.stardomains3.oxproxion_251.apk"
   },
   {
     "name": "Oxu",
@@ -15827,7 +15862,7 @@
   {
     "name": "PAIesque",
     "description": "Privacy-first fitness tracker with end-to-end encrypted group sharing",
-    "apk": "https://f-droid.org/repo/org.ojrandom.paiesque_133.apk"
+    "apk": "https://f-droid.org/repo/org.ojrandom.paiesque_135.apk"
   },
   {
     "name": "Pain Diary (PFA)",
@@ -15847,7 +15882,7 @@
   {
     "name": "PairFree",
     "description": "One light app for earbuds of many brands. No account, no internet, no tracking",
-    "apk": "https://f-droid.org/repo/io.github.omegadestroyer.pairfree_14000.apk"
+    "apk": "https://f-droid.org/repo/io.github.omegadestroyer.pairfree_16000.apk"
   },
   {
     "name": "Palette-Cycle",
@@ -15937,12 +15972,12 @@
   {
     "name": "PaperPhoneLite",
     "description": "Encrypted messaging through self-hosted Tor onion services",
-    "apk": "https://f-droid.org/repo/com.fm619.paperphonelite_30101.apk"
+    "apk": "https://f-droid.org/repo/com.fm619.paperphonelite_30105.apk"
   },
   {
     "name": "PaperPhonePlus",
     "description": "End-to-end encrypted messaging and calls",
-    "apk": "https://f-droid.org/repo/com.fm619.paperphoneplus_26005.apk"
+    "apk": "https://f-droid.org/repo/com.fm619.paperphoneplus_26006.apk"
   },
   {
     "name": "PaperTerm",
@@ -15952,7 +15987,7 @@
   {
     "name": "Pappus Travel Planner",
     "description": "From the plan to the settle-up — everything your trips involve",
-    "apk": "https://f-droid.org/repo/dev.calyptra.pappus_4071.apk"
+    "apk": "https://f-droid.org/repo/dev.calyptra.pappus_4081.apk"
   },
   {
     "name": "Parakeetype",
@@ -16022,7 +16057,7 @@
   {
     "name": "Passchain",
     "description": "Use security key with Bluetooth, NFC, USB or your phone secure element",
-    "apk": "https://f-droid.org/repo/s1m.hwfido2provider_13.apk"
+    "apk": "https://f-droid.org/repo/s1m.hwfido2provider_14.apk"
   },
   {
     "name": "Passky",
@@ -16152,7 +16187,7 @@
   {
     "name": "PCAPdroid",
     "description": "No-root network monitor, firewall and PCAP dumper for Android",
-    "apk": "https://f-droid.org/repo/com.emanuelef.remote_capture_95.apk"
+    "apk": "https://f-droid.org/repo/com.emanuelef.remote_capture_96.apk"
   },
   {
     "name": "pcontacts",
@@ -16500,9 +16535,9 @@
     "apk": "https://f-droid.org/repo/com.anysoftkeyboard.languagepack.piedmontese_6158.apk"
   },
   {
-    "name": "Piggsy",
-    "description": "Piggy banks for tracking your goals",
-    "apk": "https://f-droid.org/repo/com.nvllz.piggsy_5.apk"
+    "name": "Piggsy: Save money",
+    "description": "Save money on your terms, without pressure",
+    "apk": "https://f-droid.org/repo/com.nvllz.piggsy_6.apk"
   },
   {
     "name": "piggybudget",
@@ -16912,7 +16947,7 @@
   {
     "name": "PocketTracker",
     "description": "Tracker-style music maker for handhelds and phones — sampler, SF2, 8 tracks",
-    "apk": "https://f-droid.org/repo/com.conanizer.pockettracker_991.apk"
+    "apk": "https://f-droid.org/repo/com.conanizer.pockettracker_992.apk"
   },
   {
     "name": "PocketTRacker",
@@ -17307,7 +17342,7 @@
   {
     "name": "Privamatic",
     "description": "Your phone's privacy, scored 0–100. 50 checks, no internet permission.",
-    "apk": "https://f-droid.org/repo/com.techtrest.privamatic_8.apk"
+    "apk": "https://f-droid.org/repo/com.techtrest.privamatic_9.apk"
   },
   {
     "name": "Private DNS Quick Tile",
@@ -17435,6 +17470,11 @@
     "apk": "https://f-droid.org/repo/io.pslab_153.apk"
   },
   {
+    "name": "PsstPsst",
+    "description": "Decentralized, end-to-end encrypted messaging",
+    "apk": "https://f-droid.org/repo/chat.psstpsst.app_151.apk"
+  },
+  {
     "name": "psychphinder",
     "description": "A searcher for the TV show Psych.",
     "apk": "https://f-droid.org/repo/com.daih.psychphinder_17.apk"
@@ -17487,7 +17527,7 @@
   {
     "name": "Puzzle Games",
     "description": "300+ minimalist brain games. Challenge your logic, memory & attention in game",
-    "apk": "https://f-droid.org/repo/com.sidhant.puzzle_321.apk"
+    "apk": "https://f-droid.org/repo/com.sidhant.puzzle_331.apk"
   },
   {
     "name": "Puzzle Grid",
@@ -17557,7 +17597,7 @@
   {
     "name": "QOwnNotes",
     "description": "Offline Markdown notes synchronized safely with Nextcloud",
-    "apk": "https://f-droid.org/repo/org.qownnotes.mobile_25.apk"
+    "apk": "https://f-droid.org/repo/org.qownnotes.mobile_26.apk"
   },
   {
     "name": "QQ Notification Evolution",
@@ -17572,7 +17612,7 @@
   {
     "name": "QR Code Displayer",
     "description": "Reconstruct damaged or blurry QR codes entirely on-device for easy scanning.",
-    "apk": "https://f-droid.org/repo/app.cbdm.qrcodedisplayer_3.apk"
+    "apk": "https://f-droid.org/repo/app.cbdm.qrcodedisplayer_4.apk"
   },
   {
     "name": "QR Jukebox",
@@ -17637,7 +17677,7 @@
   {
     "name": "Quedalle",
     "description": "Quedalle in ads, tracking, accounts. Just a tile launcher.",
-    "apk": "https://f-droid.org/repo/dev.mlg.quedalle_7.apk"
+    "apk": "https://f-droid.org/repo/dev.mlg.quedalle_8.apk"
   },
   {
     "name": "Queens",
@@ -17752,7 +17792,7 @@
   {
     "name": "Quire",
     "description": "Self-hosted EPUB reader for calibre-web. No telemetry, no cloud, your data.",
-    "apk": "https://f-droid.org/repo/io.theficos.quire_261111000.apk"
+    "apk": "https://f-droid.org/repo/io.theficos.quire_261119001.apk"
   },
   {
     "name": "Quit Smoking",
@@ -17767,7 +17807,7 @@
   {
     "name": "Quitter: Habit Tracker",
     "description": "Track quitting progress, milestones, journals, and recovery reminders.",
-    "apk": "https://f-droid.org/repo/com.quitter.app_12611.apk"
+    "apk": "https://f-droid.org/repo/com.quitter.app_12631.apk"
   },
   {
     "name": "QuorumPony",
@@ -17865,6 +17905,11 @@
     "apk": "https://f-droid.org/repo/me.hackerchick.raisetoanswer_31.apk"
   },
   {
+    "name": "Rakkyo",
+    "description": "A local SOCKS5 and HTTP proxy through the Tor network, in pure Java",
+    "apk": "https://f-droid.org/repo/org.mhatta.rakkyo_3.apk"
+  },
+  {
     "name": "RakuRaku IME",
     "description": "Traditional Chinese keyboard for the EZ Input Method, with English predictions.",
     "apk": "https://f-droid.org/repo/org.ghostsinthelab.app.rakurakuime_11.apk"
@@ -17901,7 +17946,7 @@
   },
   {
     "name": "RapidSplit",
-    "description": "Split trip costs fairly: per leg, not flat. Offline, no account needed.",
+    "description": "Split trip costs fairly, leg by leg – not one flat share. Offline, no account.",
     "apk": "https://f-droid.org/repo/app.rapidsplit_40202.apk"
   },
   {
@@ -18132,7 +18177,7 @@
   {
     "name": "Remember: Notes & Reminders",
     "description": "Notes, tasks, and reminders that keep coming back until they are done.",
-    "apk": "https://f-droid.org/repo/dev.bikram.remember.gh_10800.apk"
+    "apk": "https://f-droid.org/repo/dev.bikram.remember.gh_10902.apk"
   },
   {
     "name": "Remind Me!",
@@ -18147,7 +18192,7 @@
   {
     "name": "ReminDiary",
     "description": "Offline daily journal that surfaces what you wrote this day in past years",
-    "apk": "https://f-droid.org/repo/xyz.hub13.remindiary_102009991.apk"
+    "apk": "https://f-droid.org/repo/xyz.hub13.remindiary_103009991.apk"
   },
   {
     "name": "Remindrop",
@@ -18182,7 +18227,7 @@
   {
     "name": "Renkin",
     "description": "Make your own icon pack, on your phone",
-    "apk": "https://f-droid.org/repo/dev.renkinProject.renkin_55.apk"
+    "apk": "https://f-droid.org/repo/dev.renkinProject.renkin_56.apk"
   },
   {
     "name": "Rental Calc",
@@ -18212,7 +18257,7 @@
   {
     "name": "reReminder",
     "description": "Open-source recurring reminders, many timers, own schedules, no tracking.",
-    "apk": "https://f-droid.org/repo/com.olaf.rereminder_7.apk"
+    "apk": "https://f-droid.org/repo/com.olaf.rereminder_8.apk"
   },
   {
     "name": "ReSearch",
@@ -18242,7 +18287,7 @@
   {
     "name": "Restoid - Backup Tool",
     "description": "Secure, deduplicated backup for apps and files powered by the restic engine.",
-    "apk": "https://f-droid.org/repo/io.github.hddq.restoid_301.apk"
+    "apk": "https://f-droid.org/repo/io.github.hddq.restoid_311.apk"
   },
   {
     "name": "Resume Builder",
@@ -18332,7 +18377,7 @@
   {
     "name": "Rhythm",
     "description": "Your Music, Your Rhythm - Privacy-first player with Material 3 design.",
-    "apk": "https://f-droid.org/repo/chromahub.rhythm.app_554871274.apk"
+    "apk": "https://f-droid.org/repo/chromahub.rhythm.app_554981300.apk"
   },
   {
     "name": "Ricevapp Documento Commerciale",
@@ -18377,7 +18422,7 @@
   {
     "name": "RiPlay",
     "description": "Multiplatform Music Player",
-    "apk": "https://f-droid.org/repo/it.fast4x.riplay_110.apk"
+    "apk": "https://f-droid.org/repo/it.fast4x.riplay_111.apk"
   },
   {
     "name": "Ripple: respond when panicking",
@@ -18532,7 +18577,7 @@
   {
     "name": "Rowtine",
     "description": "Knitting and crochet app: patterns, stash, counters. Offline and free.",
-    "apk": "https://f-droid.org/repo/com.rowtine.app_14.apk"
+    "apk": "https://f-droid.org/repo/com.rowtine.app_15.apk"
   },
   {
     "name": "RPClient",
@@ -18572,7 +18617,7 @@
   {
     "name": "RSS Reader",
     "description": "Compact RSS reader with offline storage and background updates.",
-    "apk": "https://f-droid.org/repo/de.lolo.rssreader_170.apk"
+    "apk": "https://f-droid.org/repo/de.lolo.rssreader_171.apk"
   },
   {
     "name": "RSSAid",
@@ -18602,7 +18647,7 @@
   {
     "name": "Rubber Ring",
     "description": "A looper for practicing song parts.",
-    "apk": "https://f-droid.org/repo/de.singular.looper_13.apk"
+    "apk": "https://f-droid.org/repo/de.singular.looper_14.apk"
   },
   {
     "name": "Rubbish Calc",
@@ -18622,7 +18667,7 @@
   {
     "name": "Ruffle",
     "description": "An Android application for ruffle.rs",
-    "apk": "https://f-droid.org/repo/rs.ruffle_2611031.apk"
+    "apk": "https://f-droid.org/repo/rs.ruffle_2611091.apk"
   },
   {
     "name": "Rufid",
@@ -18760,6 +18805,11 @@
     "apk": "https://f-droid.org/repo/com.sakayori.music_153.apk"
   },
   {
+    "name": "Sakuro",
+    "description": "Local video player with real-time, configurable upscaling",
+    "apk": "https://f-droid.org/repo/com.rinwave.sakuro_5.apk"
+  },
+  {
     "name": "Salasana",
     "description": "Generates site-specific unique passwords",
     "apk": "https://f-droid.org/repo/net.xvello.salasana_2.apk"
@@ -18812,7 +18862,7 @@
   {
     "name": "Sapio",
     "description": "Android apps that respect you!",
-    "apk": "https://f-droid.org/repo/com.klee.sapio_99.apk"
+    "apk": "https://f-droid.org/repo/com.klee.sapio_100.apk"
   },
   {
     "name": "Saracroche",
@@ -19042,7 +19092,7 @@
   {
     "name": "Scrib",
     "description": "On-device voice transcription. Your audio never leaves your phone.",
-    "apk": "https://f-droid.org/repo/org.scrib.transcriber_29.apk"
+    "apk": "https://f-droid.org/repo/org.scrib.transcriber_30.apk"
   },
   {
     "name": "Scribe4",
@@ -19482,7 +19532,7 @@
   {
     "name": "Shattered Pixel Dungeon",
     "description": "A roguelike dungeon crawler RPG that's simple to get into but hard to master!",
-    "apk": "https://f-droid.org/repo/com.shatteredpixel.shatteredpixeldungeon_911.apk"
+    "apk": "https://f-droid.org/repo/com.shatteredpixel.shatteredpixeldungeon_919.apk"
   },
   {
     "name": "Sheepy Horn",
@@ -19551,8 +19601,8 @@
   },
   {
     "name": "Shiori",
-    "description": "Client for your self-hosted Shiori bookmarks. Save from any app, read offline.",
-    "apk": "https://f-droid.org/repo/com.desarrollodroide.pagekeeper_57.apk"
+    "description": "Requires your own Shiori server. Save links from any app and read offline.",
+    "apk": "https://f-droid.org/repo/com.desarrollodroide.pagekeeper_58.apk"
   },
   {
     "name": "Ship Captain and Crew",
@@ -19977,7 +20027,7 @@
   {
     "name": "SimpleX Chat",
     "description": "SimpleX Chat - e2e encrypted messenger without any user IDs - private by design!",
-    "apk": "https://f-droid.org/repo/chat.simplex.app_393.apk"
+    "apk": "https://f-droid.org/repo/chat.simplex.app_395.apk"
   },
   {
     "name": "SimpleXray",
@@ -20047,7 +20097,7 @@
   {
     "name": "SiYuan",
     "description": "Open-source knowledge workspace for humans and AI agents",
-    "apk": "https://f-droid.org/repo/org.b3log.siyuan_458.apk"
+    "apk": "https://f-droid.org/repo/org.b3log.siyuan_475.apk"
   },
   {
     "name": "Sketching (PFA)",
@@ -20092,12 +20142,12 @@
   {
     "name": "SkyTube",
     "description": "An ad-free and open-source YouTube client.",
-    "apk": "https://f-droid.org/repo/free.rm.skytube.oss_60.apk"
+    "apk": "https://f-droid.org/repo/free.rm.skytube.oss_61.apk"
   },
   {
     "name": "SkyTube Legacy",
     "description": "An ad-free and open-source YouTube client for legacy devices.",
-    "apk": "https://f-droid.org/repo/free.rm.skytube.legacy.oss_57.apk"
+    "apk": "https://f-droid.org/repo/free.rm.skytube.legacy.oss_58.apk"
   },
   {
     "name": "Skywire",
@@ -20132,7 +20182,7 @@
   {
     "name": "Sleep Secret",
     "description": "Record the night, classify sounds on-device, get a morning report.",
-    "apk": "https://f-droid.org/repo/com.sleepsecret.sleep_secret_225011.apk"
+    "apk": "https://f-droid.org/repo/com.sleepsecret.sleep_secret_225021.apk"
   },
   {
     "name": "Sleep Timer",
@@ -20432,7 +20482,7 @@
   {
     "name": "SnowRaven",
     "description": "Birding tools and data explorer for your eBird and Macaulay Library exports",
-    "apk": "https://f-droid.org/repo/com.dtgibson.snowraven_10000731.apk"
+    "apk": "https://f-droid.org/repo/com.dtgibson.snowraven_10000741.apk"
   },
   {
     "name": "Sobuu",
@@ -20647,7 +20697,7 @@
   {
     "name": "SpamBlocker Extended (Call/SMS/Notification)",
     "description": "Spam Call/SMS/Notification blocker",
-    "apk": "https://f-droid.org/repo/dev.kerballone.spamblocker_620.apk"
+    "apk": "https://f-droid.org/repo/dev.kerballone.spamblocker_621.apk"
   },
   {
     "name": "Spanish for AnySoftKeyboard",
@@ -20736,7 +20786,7 @@
   },
   {
     "name": "SponsorCut",
-    "description": "Remove sponsor segments from local video and audio files using SponsorBlock.",
+    "description": "Remove unwanted segments from local video and audio files, with optional segment",
     "apk": "https://f-droid.org/repo/com.sponsorcut_3.apk"
   },
   {
@@ -20857,7 +20907,7 @@
   {
     "name": "Standard Notes",
     "description": "An end-to-end encrypted note-taking app for digitalists and professionals",
-    "apk": "https://f-droid.org/repo/com.standardnotes_3005237.apk"
+    "apk": "https://f-droid.org/repo/com.standardnotes_3005238.apk"
   },
   {
     "name": "Stanley",
@@ -20961,8 +21011,8 @@
   },
   {
     "name": "Stepsy: Step Counter",
-    "description": "Your lightweight step counting buddy",
-    "apk": "https://f-droid.org/repo/com.nvllz.stepsy_17.apk"
+    "description": "Lightweight step counting app",
+    "apk": "https://f-droid.org/repo/com.nvllz.stepsy_18.apk"
   },
   {
     "name": "Sterna Mail",
@@ -21147,7 +21197,7 @@
   {
     "name": "subtracks",
     "description": "A clean, open source Subsonic music player",
-    "apk": "https://f-droid.org/repo/com.subtracks_13.apk"
+    "apk": "https://f-droid.org/repo/com.subtracks_14.apk"
   },
   {
     "name": "Subz",
@@ -21202,7 +21252,7 @@
   {
     "name": "Suivi compteurs: meter tracker",
     "description": "Read your meters and forecast your consumption, weather-adjusted.",
-    "apk": "https://f-droid.org/repo/be.suivicompteurs.app_132.apk"
+    "apk": "https://f-droid.org/repo/be.suivicompteurs.app_133.apk"
   },
   {
     "name": "Sumatora",
@@ -21212,7 +21262,7 @@
   {
     "name": "Sumire Japanese Keyboard Lite F-Droid",
     "description": "Private offline Japanese keyboard with user dictionary and snippets",
-    "apk": "https://f-droid.org/repo/com.kazumaproject.markdownhelperkeyboard.lite.fdroid_832.apk"
+    "apk": "https://f-droid.org/repo/com.kazumaproject.markdownhelperkeyboard.lite.fdroid_833.apk"
   },
   {
     "name": "Summit for Lemmy and PieFed",
@@ -21272,7 +21322,7 @@
   {
     "name": "Supernova Launcher",
     "description": "A deeply customizable, offline home screen with gestures, folders and a feed.",
-    "apk": "https://f-droid.org/repo/com.supernova.launcher_23.apk"
+    "apk": "https://f-droid.org/repo/com.supernova.launcher_24.apk"
   },
   {
     "name": "SuperShopaholic",
@@ -21402,7 +21452,7 @@
   {
     "name": "Syncthing-Fork",
     "description": "Wrapper for Syncthing - Open and decentralized file synchronization",
-    "apk": "https://f-droid.org/repo/com.github.catfriend1.syncthingfork_2010500.apk"
+    "apk": "https://f-droid.org/repo/com.github.catfriend1.syncthingfork_2010600.apk"
   },
   {
     "name": "Syncthing-Lite",
@@ -21522,7 +21572,7 @@
   {
     "name": "TailSocks",
     "description": "Unofficial Tailscale client: local SOCKS5/HTTP proxy, optional VPN, root mode",
-    "apk": "https://f-droid.org/repo/io.github.bropines.tailscaled_5060001.apk"
+    "apk": "https://f-droid.org/repo/io.github.bropines.tailscaled_5070001.apk"
   },
   {
     "name": "Taison",
@@ -21557,7 +21607,7 @@
   {
     "name": "Tallybook",
     "description": "Private, offline-first expense and budget tracker, no account required",
-    "apk": "https://f-droid.org/repo/io.github.herrerad85.tallybook_94.apk"
+    "apk": "https://f-droid.org/repo/io.github.herrerad85.tallybook_95.apk"
   },
   {
     "name": "Tamazight for AnySoftKeyboard",
@@ -21567,7 +21617,7 @@
   {
     "name": "Tane",
     "description": "Your seed bank in your pocket — offline, encrypted, no account.",
-    "apk": "https://f-droid.org/repo/org.comunes.tane_351.apk"
+    "apk": "https://f-droid.org/repo/org.comunes.tane_421.apk"
   },
   {
     "name": "Tangram",
@@ -21667,7 +21717,7 @@
   {
     "name": "TEA Autonomia",
     "description": "Offline routines, crisis communication and regulation tools for autistic adults",
-    "apk": "https://f-droid.org/repo/com.teamvp.app_131.apk"
+    "apk": "https://f-droid.org/repo/com.teamvp.app_151.apk"
   },
   {
     "name": "TEA Kids",
@@ -21737,7 +21787,7 @@
   {
     "name": "Tents",
     "description": "A logic puzzle game where goal is to place tents in the grid",
-    "apk": "https://f-droid.org/repo/com.sidhant.tents_31.apk"
+    "apk": "https://f-droid.org/repo/com.sidhant.tents_41.apk"
   },
   {
     "name": "Termbin",
@@ -21842,7 +21892,7 @@
   {
     "name": "TeXslate",
     "description": "On-device LaTeX/XeTeX editor: compile & PDF preview offline, no cloud",
-    "apk": "https://f-droid.org/repo/de.bgg_home.texslate_27.apk"
+    "apk": "https://f-droid.org/repo/de.bgg_home.texslate_28.apk"
   },
   {
     "name": "Text Launcher",
@@ -22027,7 +22077,7 @@
   {
     "name": "Tickdroid",
     "description": "Daily habit and event tracker for Nextcloud",
-    "apk": "https://f-droid.org/repo/com.martinhammer.tickdroid_10.apk"
+    "apk": "https://f-droid.org/repo/com.martinhammer.tickdroid_11.apk"
   },
   {
     "name": "Tickmate",
@@ -22077,7 +22127,7 @@
   {
     "name": "Tilde Friends",
     "description": "A Secure Scuttlebutt decentralized social network client",
-    "apk": "https://f-droid.org/repo/com.unprompted.tildefriends.fdroid_65.apk"
+    "apk": "https://f-droid.org/repo/com.unprompted.tildefriends.fdroid_66.apk"
   },
   {
     "name": "Tile Match",
@@ -22507,7 +22557,7 @@
   {
     "name": "Trackhop",
     "description": "Sync playlists across music services, on your phone, with no ads or account",
-    "apk": "https://f-droid.org/repo/com.xlollx.songport_171.apk"
+    "apk": "https://f-droid.org/repo/com.xlollx.songport_176.apk"
   },
   {
     "name": "TrackR Finder",
@@ -22532,7 +22582,7 @@
   {
     "name": "Trail Sense",
     "description": "Use your phone's sensors to assist with wilderness treks",
-    "apk": "https://f-droid.org/repo/com.kylecorry.trail_sense_146.apk"
+    "apk": "https://f-droid.org/repo/com.kylecorry.trail_sense_147.apk"
   },
   {
     "name": "Trailence",
@@ -22552,7 +22602,7 @@
   {
     "name": "trale",
     "description": "privacy-respecting body weight-diary",
-    "apk": "https://f-droid.org/repo/de.quantumphysique.trale_481.apk"
+    "apk": "https://f-droid.org/repo/de.quantumphysique.trale_491.apk"
   },
   {
     "name": "Tranquil Stopwatch",
@@ -22667,7 +22717,7 @@
   {
     "name": "TRIfA",
     "description": "TRIfA Tox Client",
-    "apk": "https://f-droid.org/repo/com.zoffcc.applications.trifa_10314.apk"
+    "apk": "https://f-droid.org/repo/com.zoffcc.applications.trifa_10316.apk"
   },
   {
     "name": "Trigger",
@@ -22737,12 +22787,12 @@
   {
     "name": "Tryst",
     "description": "Private, offline, encrypted tracker for your intimate life.",
-    "apk": "https://f-droid.org/repo/app.tryst_16.apk"
+    "apk": "https://f-droid.org/repo/app.tryst_19.apk"
   },
   {
     "name": "Träwelldroid",
     "description": "Free check-in service for recording journeys in public transport",
-    "apk": "https://f-droid.org/repo/de.hbch.traewelling_227.apk"
+    "apk": "https://f-droid.org/repo/de.hbch.traewelling_224.apk"
   },
   {
     "name": "Tsacdop - Podcast Player",
@@ -22907,7 +22957,7 @@
   {
     "name": "Tuta Mail",
     "description": "Encrypted email & calendar service - easy to use, secure by design.",
-    "apk": "https://f-droid.org/repo/de.tutao.tutanota_396737.apk"
+    "apk": "https://f-droid.org/repo/de.tutao.tutanota_396740.apk"
   },
   {
     "name": "Tutor Language",
@@ -23055,6 +23105,11 @@
     "apk": "https://f-droid.org/repo/io.github.muntashirakon.unapkm_3.apk"
   },
   {
+    "name": "Unbar",
+    "description": "DNS-tunnel VPN for internet blackouts, when DNS is the only way out",
+    "apk": "https://f-droid.org/repo/com.breakthebarriers.unbar_21.apk"
+  },
+  {
     "name": "Unchained",
     "description": "App to interact with Real Debrid",
     "apk": "https://f-droid.org/repo/com.github.livingwithhippos.unchained_60.apk"
@@ -23062,7 +23117,7 @@
   {
     "name": "Unciv",
     "description": "Open source 4X civilization-building game",
-    "apk": "https://f-droid.org/repo/com.unciv.app_1285.apk"
+    "apk": "https://f-droid.org/repo/com.unciv.app_1286.apk"
   },
   {
     "name": "UnderEat",
@@ -23122,7 +23177,7 @@
   {
     "name": "Universal Installer",
     "description": "APK/XAPK installer with silent installs via Shizuku, Root or Dhizuku.",
-    "apk": "https://f-droid.org/repo/app.pwhs.universalinstaller_44.apk"
+    "apk": "https://f-droid.org/repo/app.pwhs.universalinstaller_45.apk"
   },
   {
     "name": "unjumble",
@@ -23192,7 +23247,7 @@
   {
     "name": "UntrackMe",
     "description": null,
-    "apk": "https://f-droid.org/repo/app.fedilab.nitterizeme_32.apk"
+    "apk": "https://f-droid.org/repo/app.fedilab.nitterizeme_33.apk"
   },
   {
     "name": "UntrackMe Lite",
@@ -23492,12 +23547,12 @@
   {
     "name": "Vault Explorer",
     "description": "Encrypted container explorer: VeraCrypt, LUKS, BitLocker, Cryptomator, gocryptfs",
-    "apk": "https://f-droid.org/repo/com.aeidolon.vaultexplorer_6003.apk"
+    "apk": "https://f-droid.org/repo/com.aeidolon.vaultexplorer_6203.apk"
   },
   {
     "name": "VaultPony",
     "description": "Encrypted vaults you control, compatible with VeraCrypt.",
-    "apk": "https://f-droid.org/repo/dev.norsehorse.vaultpony_6.apk"
+    "apk": "https://f-droid.org/repo/dev.norsehorse.vaultpony_7.apk"
   },
   {
     "name": "VaultX - Secure Password Manager",
@@ -23582,7 +23637,7 @@
   {
     "name": "Vernet - Know your network",
     "description": "Know your network. Discover, scan & diagnose.",
-    "apk": "https://f-droid.org/repo/org.fsociety.vernet_80.apk"
+    "apk": "https://f-droid.org/repo/org.fsociety.vernet_84.apk"
   },
   {
     "name": "Vertretungsplan.io - free substitution plan App",
@@ -23612,7 +23667,7 @@
   {
     "name": "Vetro",
     "description": "Minimal local-first media manager",
-    "apk": "https://f-droid.org/repo/com.phnem.vetro_353.apk"
+    "apk": "https://f-droid.org/repo/com.phnem.vetro_355.apk"
   },
   {
     "name": "Vibe",
@@ -23642,7 +23697,7 @@
   {
     "name": "Victoria Launcher",
     "description": "An open source Niagara Launcher alternative — a minimal, list-based home screen",
-    "apk": "https://f-droid.org/repo/dev.victorialauncher_125.apk"
+    "apk": "https://f-droid.org/repo/dev.victorialauncher_142.apk"
   },
   {
     "name": "Video Diary",
@@ -23762,7 +23817,7 @@
   {
     "name": "VocaPhone",
     "description": "Voice dictation keyboard that transcribes on hardware you control",
-    "apk": "https://f-droid.org/repo/com.vocahq.vocaphone_33.apk"
+    "apk": "https://f-droid.org/repo/com.vocahq.vocaphone_34.apk"
   },
   {
     "name": "Voclet",
@@ -23772,7 +23827,7 @@
   {
     "name": "Voice Audiobook Player",
     "description": "A calm audiobook player for your own files. No account, no ads.",
-    "apk": "https://f-droid.org/repo/de.ph1b.audiobook_5410006.apk"
+    "apk": "https://f-droid.org/repo/de.ph1b.audiobook_5410008.apk"
   },
   {
     "name": "Voice Keyboard",
@@ -23797,7 +23852,7 @@
   {
     "name": "VoicePlus – Audiobook Player",
     "description": "Play local audiobooks with a smart sleep timer and listening stats.",
-    "apk": "https://f-droid.org/repo/com.github.mistermo_vibecode.voiceplus_5408005.apk"
+    "apk": "https://f-droid.org/repo/com.github.mistermo_vibecode.voiceplus_5408022.apk"
   },
   {
     "name": "Voicesmith",
@@ -23877,7 +23932,7 @@
   {
     "name": "Voyage",
     "description": "Matrix client for Android, based on Element Classic",
-    "apk": "https://f-droid.org/repo/im.voyage.app_402610291.apk"
+    "apk": "https://f-droid.org/repo/im.voyage.app_402611151.apk"
   },
   {
     "name": "Voyager",
@@ -23906,8 +23961,8 @@
   },
   {
     "name": "Vulcan",
-    "description": "A full-featured home screen with no internet access, ads or trackers",
-    "apk": "https://f-droid.org/repo/dev.vulcanlauncher_18.apk"
+    "description": "A full home screen in half a megabyte, with no internet access or trackers",
+    "apk": "https://f-droid.org/repo/dev.vulcanlauncher_27.apk"
   },
   {
     "name": "Vynody",
@@ -23937,7 +23992,7 @@
   {
     "name": "WAFRN",
     "description": "The social network that respects you",
-    "apk": "https://f-droid.org/repo/dev.djara.wafrn_rn_10170021.apk"
+    "apk": "https://f-droid.org/repo/dev.djara.wafrn_rn_10170031.apk"
   },
   {
     "name": "WageBit",
@@ -24062,7 +24117,7 @@
   {
     "name": "Waste Works",
     "description": "A casual recycling clicker: take trash apart, find valuables, equip your worker",
-    "apk": "https://f-droid.org/repo/studio.coldstream.waste_works_191.apk"
+    "apk": "https://f-droid.org/repo/studio.coldstream.waste_works_211.apk"
   },
   {
     "name": "Wasted",
@@ -24352,7 +24407,7 @@
   {
     "name": "Where",
     "description": "End-to-end encrypted realtime location sharing",
-    "apk": "https://f-droid.org/repo/net.af0.where_1401.apk"
+    "apk": "https://f-droid.org/repo/net.af0.where_1402.apk"
   },
   {
     "name": "Where It Went",
@@ -24422,7 +24477,7 @@
   {
     "name": "Why? – mindful unlocks",
     "description": "Asks why you unlock your phone. See your habits. No internet. No tracking.",
-    "apk": "https://f-droid.org/repo/cz.kutner.why_10001.apk"
+    "apk": "https://f-droid.org/repo/cz.kutner.why_10002.apk"
   },
   {
     "name": "Wi-Fi Reminders",
@@ -24577,7 +24632,7 @@
   {
     "name": "WM Keyboard",
     "description": "A private, offline keyboard: 955 languages, smart typing, themes, and tools.",
-    "apk": "https://f-droid.org/repo/com.wasimaster.wmkeyboard_392.apk"
+    "apk": "https://f-droid.org/repo/com.wasimaster.wmkeyboard_422.apk"
   },
   {
     "name": "Wocheneinkauf",
@@ -24603,6 +24658,11 @@
     "name": "WonderDroid X",
     "description": "Bandai Wonderswan emulator",
     "apk": "https://f-droid.org/repo/com.atelieryl.wonderdroid_51.apk"
+  },
+  {
+    "name": "Word Hunter Pocket",
+    "description": "Read texts, save vocabulary, and review words with spaced repetition",
+    "apk": "https://f-droid.org/repo/com.wordhunter.pocket_101100599.apk"
   },
   {
     "name": "Word Tracer",
@@ -24727,7 +24787,7 @@
   {
     "name": "XDYou",
     "description": "Free and Open Source data assistant for XDU students.",
-    "apk": "https://f-droid.org/repo/io.github.benderblog.traintime_pda_461.apk"
+    "apk": "https://f-droid.org/repo/io.github.benderblog.traintime_pda_481.apk"
   },
   {
     "name": "Xed-Editor",
@@ -24782,7 +24842,7 @@
   {
     "name": "xnotes",
     "description": "Handwriting notes and sketching app with stylus support",
-    "apk": "https://f-droid.org/repo/com.xnotes_68.apk"
+    "apk": "https://f-droid.org/repo/com.xnotes_70.apk"
   },
   {
     "name": "Xournal++",
@@ -24807,7 +24867,7 @@
   {
     "name": "XPRS",
     "description": "Off-grid messenger over the internet, Reticulum and a Bluetooth mesh",
-    "apk": "https://f-droid.org/repo/com.xprs.app_4005951.apk"
+    "apk": "https://f-droid.org/repo/com.xprs.app_4007931.apk"
   },
   {
     "name": "Xray",
@@ -24862,7 +24922,7 @@
   {
     "name": "Yagni Launcher",
     "description": "Stock Android Launcher From Scratch",
-    "apk": "https://f-droid.org/repo/com.eblan.launcher_112.apk"
+    "apk": "https://f-droid.org/repo/com.eblan.launcher_114.apk"
   },
   {
     "name": "Yahora",
@@ -25002,7 +25062,7 @@
   {
     "name": "Yubico Authenticator",
     "description": "Generate OATH codes with YubiKey NEO over NFC",
-    "apk": "https://f-droid.org/repo/com.yubico.yubioath_703081.apk"
+    "apk": "https://f-droid.org/repo/com.yubico.yubioath_703091.apk"
   },
   {
     "name": "Yucata Envoy",
